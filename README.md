@@ -10,7 +10,7 @@ Users can enter a movie title and receive five ranked recommendations. The appli
 
 ## Application Preview
 
-![Movie Recommender Screenshot](screenshots/010729.png)
+![Movie Recommender Screenshot](screenshots/movie-recommender.png)
 
 ## Technologies
 
