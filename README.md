@@ -65,7 +65,6 @@ Movie-Recommender/
 ├── main.py
 ├── ui.py
 ├── requirements.txt
-├── .gitignore
 ├── tmdb_5000_movies.csv
 └── tmdb_5000_credits.csv
 ```
@@ -80,7 +79,7 @@ Movie-Recommender/
 
 ```bash
 git clone https://github.com/ricardourbinaa/Movie-Recommender.git
-cd YOUR-REPOSITORY
+cd Movie-Recommender
 ```
 
 **2. Install dependencies**
